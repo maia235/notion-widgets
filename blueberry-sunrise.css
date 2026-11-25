@@ -31,7 +31,7 @@
   color-scheme: light;
   /* the page and its layers */
   --backdrop: #eee7fd;  /* behind a frame or a sheet */
-  --ground: #fdfaf5;  /* the page: my Notion cream */
+  --ground: #fdfaf5;  /* the page: my cream */
   --pane: #f6f2fe;  /* side panels: the shade side, a cool lilac wash */
   --surface: #ffffff;  /* cards and bars: sun white */
   --raised: #ffffff;  /* controls on a card */
