@@ -1,6 +1,6 @@
-/* Blueberry Sunrise 1.4.0: a design system, as one self-contained file of CSS custom properties.
+/* Blueberry Sunrise 1.5.0: a design system, as one self-contained file of CSS custom properties.
 
-   GENERATED from the Blueberry Sunrise root 8491c1f3dd1b; never edit this file by hand (a change here is overwritten by
+   GENERATED from the Blueberry Sunrise root 6197a22f7db9; never edit this file by hand (a change here is overwritten by
    the next generation).
 
    Light is the sunrise: sunlight on cream, cool violet shadow, clean pastel blocks in a plum outline. Dark is the
@@ -18,11 +18,11 @@
 
    Contrast, worked out for every pair of writing or mark that can occur (WCAG ratio; body text 4.5 or better,
    large text, outlines and marks 3 or better):
-   699 pairs, every one passing; the full table is in the record. The lowest of each kind:
+   715 pairs, every one passing; the full table is in the record. The lowest of each kind:
    light  writing  lav:hue-wash-line on lav:hue-fill #5d3bbc on #d6c1ff   4.59  (floor 4.5)
-   light  mark     amber-line on amber              #9c5300 on #ffb66c   3.33  (floor 3)
+   light  mark     butter-mark-edge on butter:hue-box #c0881f on #ffffff   3.10  (floor 3)
    dark   writing  ink-2 on amber                   #55426f on #ffb66c   5.08  (floor 4.5)
-   dark   mark     lav:hue-ring on lav:hue-fill     #6642cb on #c4adef   3.30  (floor 3)
+   dark   mark     butter-mark-edge on butter:hue-box #b8801f on #fbfaff   3.29  (floor 3)
 */
 
 /* ---------- light: the default, and any element with data-theme="light" ---------- */
@@ -54,26 +54,27 @@
   /* the seven hues (aqua joined on 19 Nov) and cream, each with its own ramp: wash, tint, solid (the bare name),
      shade, line; then how a block filled with the hue is written on: its writing, secondary writing, the hue as
      writing, its marks (the main button, a filled bar, a done step) and the writing on them, and the block's lip;
-     then its two other depths: pale (a small question, a filed line) and deep (a hard deadline, my Focus). In light
-     every block takes ink, plum marks and my plum lip */
+     then its two other depths: pale (a small question, a filed line) and deep (a hard deadline, my Focus); and its
+     mark edge, a soft deeper tone of the hue that edges its data marks (my pick, 2 Dec 2026). In light every block
+     takes ink, plum marks and my plum lip */
   --pink-wash: #fff2f5; --pink-tint: #ffe3eb; --pink: #ffc2da; --pink-shade: #ed92ca; --pink-line: #8c2d7f;
-  --pink-on-wash: var(--ink); --pink-on-wash-2: var(--ink-2); --pink-wash-line: var(--pink-line); --pink-wash-mark: var(--primary); --pink-on-mark: var(--on-primary); --pink-wash-lip: var(--lip); --pink-pale: var(--pink-wash); --pink-deep: #f9a8cb;
+  --pink-on-wash: var(--ink); --pink-on-wash-2: var(--ink-2); --pink-wash-line: var(--pink-line); --pink-wash-mark: var(--primary); --pink-on-mark: var(--on-primary); --pink-wash-lip: var(--lip); --pink-pale: var(--pink-wash); --pink-deep: #f9a8cb; --pink-mark-edge: #ca62a1;
   --peach-wash: #fff3ea; --peach-tint: #fee6d5; --peach: #ffcab0; --peach-shade: #fc9e88; --peach-line: #882547;
-  --peach-on-wash: var(--ink); --peach-on-wash-2: var(--ink-2); --peach-wash-line: var(--peach-line); --peach-wash-mark: var(--primary); --peach-on-mark: var(--on-primary); --peach-wash-lip: var(--lip); --peach-pale: var(--peach-wash); --peach-deep: #feb391;
+  --peach-on-wash: var(--ink); --peach-on-wash-2: var(--ink-2); --peach-wash-line: var(--peach-line); --peach-wash-mark: var(--primary); --peach-on-mark: var(--on-primary); --peach-wash-lip: var(--lip); --peach-pale: var(--peach-wash); --peach-deep: #feb391; --peach-mark-edge: #db6c44;
   --butter-wash: #fefbe4; --butter-tint: #fef9cf; --butter: #fef4b4; --butter-shade: #fbd774; --butter-line: #552463;
-  --butter-on-wash: var(--ink); --butter-on-wash-2: var(--ink-2); --butter-wash-line: var(--butter-line); --butter-wash-mark: var(--primary); --butter-on-mark: var(--on-primary); --butter-wash-lip: var(--lip); --butter-pale: var(--butter-wash); --butter-deep: #fae387;
+  --butter-on-wash: var(--ink); --butter-on-wash-2: var(--ink-2); --butter-wash-line: var(--butter-line); --butter-wash-mark: var(--primary); --butter-on-mark: var(--on-primary); --butter-wash-lip: var(--lip); --butter-pale: var(--butter-wash); --butter-deep: #fae387; --butter-mark-edge: #c0881f;
   --mint-wash: #e6fdf0; --mint-tint: #cafce2; --mint: #9ef5cf; --mint-shade: #59dac1; --mint-line: #006263;
-  --mint-on-wash: var(--ink); --mint-on-wash-2: var(--ink-2); --mint-wash-line: var(--mint-line); --mint-wash-mark: var(--primary); --mint-on-mark: var(--on-primary); --mint-wash-lip: var(--lip); --mint-pale: var(--mint-wash); --mint-deep: #79e4be;
+  --mint-on-wash: var(--ink); --mint-on-wash-2: var(--ink-2); --mint-wash-line: var(--mint-line); --mint-wash-mark: var(--primary); --mint-on-mark: var(--on-primary); --mint-wash-lip: var(--lip); --mint-pale: var(--mint-wash); --mint-deep: #79e4be; --mint-mark-edge: #1aa291;
   /* aqua: the seventh hue (19 Nov), a clear pool between mint and sky; it is Stream's */
   --aqua-wash: #e7fbfe; --aqua-tint: #ccf8fd; --aqua: #98eff9; --aqua-shade: #51c3d6; --aqua-line: #00576e;
-  --aqua-on-wash: var(--ink); --aqua-on-wash-2: var(--ink-2); --aqua-wash-line: var(--aqua-line); --aqua-wash-mark: var(--primary); --aqua-on-mark: var(--on-primary); --aqua-wash-lip: var(--lip); --aqua-pale: var(--aqua-wash); --aqua-deep: #6ddeed;
+  --aqua-on-wash: var(--ink); --aqua-on-wash-2: var(--ink-2); --aqua-wash-line: var(--aqua-line); --aqua-wash-mark: var(--primary); --aqua-on-mark: var(--on-primary); --aqua-wash-lip: var(--lip); --aqua-pale: var(--aqua-wash); --aqua-deep: #6ddeed; --aqua-mark-edge: #2897ad;
   --sky-wash: #edf8fe; --sky-tint: #d9effe; --sky: #b2dcff; --sky-shade: #81b8f9; --sky-line: #2b55ae;
-  --sky-on-wash: var(--ink); --sky-on-wash-2: var(--ink-2); --sky-wash-line: var(--sky-line); --sky-wash-mark: var(--primary); --sky-on-mark: var(--on-primary); --sky-wash-lip: var(--lip); --sky-pale: var(--sky-wash); --sky-deep: #8fc9fd;
+  --sky-on-wash: var(--ink); --sky-on-wash-2: var(--ink-2); --sky-wash-line: var(--sky-line); --sky-wash-mark: var(--primary); --sky-on-mark: var(--on-primary); --sky-wash-lip: var(--lip); --sky-pale: var(--sky-wash); --sky-deep: #8fc9fd; --sky-mark-edge: #4f87db;
   --lav-wash: #f7f2fe; --lav-tint: #ede2ff; --lav: #d6c1ff; --lav-shade: #ad95f7; --lav-line: #5d3bbc;
-  --lav-on-wash: var(--ink); --lav-on-wash-2: var(--ink-2); --lav-wash-line: var(--lav-line); --lav-wash-mark: var(--primary); --lav-on-mark: var(--on-primary); --lav-wash-lip: var(--lip); --lav-pale: var(--lav-wash); --lav-deep: #c3aafb;
+  --lav-on-wash: var(--ink); --lav-on-wash-2: var(--ink-2); --lav-wash-line: var(--lav-line); --lav-wash-mark: var(--primary); --lav-on-mark: var(--on-primary); --lav-wash-lip: var(--lip); --lav-pale: var(--lav-wash); --lav-deep: #c3aafb; --lav-mark-edge: #8568db;
   /* cream: not a hue of the rainbow. Paper, for what belongs to no wing: Opal and the Viv itself. By day the white block */
   --cream-wash: #ffffff; --cream-tint: #f6f2fe; --cream: #ffffff; --cream-shade: #d3c6ef; --cream-line: #441d68;
-  --cream-on-wash: var(--ink); --cream-on-wash-2: var(--ink-2); --cream-wash-line: var(--cream-line); --cream-wash-mark: var(--primary); --cream-on-mark: var(--on-primary); --cream-wash-lip: var(--lip); --cream-pale: var(--cream-wash); --cream-deep: #ece4fd;
+  --cream-on-wash: var(--ink); --cream-on-wash-2: var(--ink-2); --cream-wash-line: var(--cream-line); --cream-wash-mark: var(--primary); --cream-on-mark: var(--on-primary); --cream-wash-lip: var(--lip); --cream-pale: var(--cream-wash); --cream-deep: #ece4fd; --cream-mark-edge: #937fbf;
   /* signals, outside the rainbow */
   --red: #ce033f;  /* a true problem, always with words */
   --red-wash: #ffeaec;  /* the quiet fill behind a problem */
@@ -168,31 +169,32 @@
     /* the seven hues and cream at night. A block is a LIT WINDOW (19 Nov): wash is the window's fill, a soft luminous
        pastel written on in ink; tint and the solid are the pastel itself (the pill, the lip, the other buttons);
        shade is the edge of its boxes and its bar's track; line is the hue as writing on the night; pale and deep
-       are its two other depths. One rule for all of them; every value set by hand, by eye, on real pages */
+       are its two other depths; mark edge edges its data marks (2 Dec 2026). One rule for all of them; every value set by
+       hand, by eye, on real pages */
     /* rose */
     --pink-wash: #e9a7c3; --pink-tint: #ffbcd8; --pink: #ffbcd8; --pink-shade: #d576b3; --pink-line: #ffc7de;
-    --pink-on-wash: var(--ink); --pink-on-wash-2: #4b3765; --pink-wash-line: var(--plum); --pink-wash-mark: var(--plum); --pink-on-mark: #ffffff; --pink-wash-lip: var(--pink); --pink-pale: #ffe5ef; --pink-deep: #d987ac;
+    --pink-on-wash: var(--ink); --pink-on-wash-2: #4b3765; --pink-wash-line: var(--plum); --pink-wash-mark: var(--plum); --pink-on-mark: #ffffff; --pink-wash-lip: var(--pink); --pink-pale: #ffe5ef; --pink-deep: #d987ac; --pink-mark-edge: #b95391;
     /* apricot */
     --peach-wash: #f2b493; --peach-tint: #ffc6ab; --peach: #ffc6ab; --peach-shade: #e47d6d; --peach-line: #ffcfb9;
-    --peach-on-wash: var(--ink); --peach-on-wash-2: #4b3765; --peach-wash-line: var(--plum); --peach-wash-mark: var(--plum); --peach-on-mark: #ffffff; --peach-wash-lip: var(--peach); --peach-pale: #ffe8db; --peach-deep: #e89771;
+    --peach-on-wash: var(--ink); --peach-on-wash-2: #4b3765; --peach-wash-line: var(--plum); --peach-wash-mark: var(--plum); --peach-on-mark: #ffffff; --peach-wash-lip: var(--peach); --peach-pale: #ffe8db; --peach-deep: #e89771; --peach-mark-edge: #cc5d3a;
     /* moonlit gold */
     --butter-wash: #eadc96; --butter-tint: #fcf1aa; --butter: #fcf1aa; --butter-shade: #e4b65c; --butter-line: #fcf1aa;
-    --butter-on-wash: var(--ink); --butter-on-wash-2: #4b3765; --butter-wash-line: var(--plum); --butter-wash-mark: var(--plum); --butter-on-mark: #ffffff; --butter-wash-lip: var(--butter); --butter-pale: #f8f2d2; --butter-deep: #e4c76c;
+    --butter-on-wash: var(--ink); --butter-on-wash-2: #4b3765; --butter-wash-line: var(--plum); --butter-wash-mark: var(--plum); --butter-on-mark: #ffffff; --butter-wash-lip: var(--butter); --butter-pale: #f8f2d2; --butter-deep: #e4c76c; --butter-mark-edge: #b8801f;
     /* mint */
     --mint-wash: #89dbbe; --mint-tint: #9bf4cf; --mint: #9bf4cf; --mint-shade: #43bba7; --mint-line: #9bf4cf;
-    --mint-on-wash: var(--ink); --mint-on-wash-2: #4b3765; --mint-wash-line: var(--plum); --mint-wash-mark: var(--plum); --mint-on-mark: #ffffff; --mint-wash-lip: var(--mint); --mint-pale: #d7f6ea; --mint-deep: #5dc2a5;
+    --mint-on-wash: var(--ink); --mint-on-wash-2: #4b3765; --mint-wash-line: var(--plum); --mint-wash-mark: var(--plum); --mint-on-mark: #ffffff; --mint-wash-lip: var(--mint); --mint-pale: #d7f6ea; --mint-deep: #5dc2a5; --mint-mark-edge: #1d9387;
     /* aqua: a clear pool, between mint and sky */
     --aqua-wash: #8fe4f0; --aqua-tint: #96f1fb; --aqua: #96f1fb; --aqua-shade: #39b7cb; --aqua-line: #a3eff7;
-    --aqua-on-wash: var(--ink); --aqua-on-wash-2: #4b3765; --aqua-wash-line: var(--plum); --aqua-wash-mark: var(--plum); --aqua-on-mark: #ffffff; --aqua-wash-lip: var(--aqua); --aqua-pale: #d4f6fb; --aqua-deep: #63ccdd;
+    --aqua-on-wash: var(--ink); --aqua-on-wash-2: #4b3765; --aqua-wash-line: var(--plum); --aqua-wash-mark: var(--plum); --aqua-on-mark: #ffffff; --aqua-wash-lip: var(--aqua); --aqua-pale: #d4f6fb; --aqua-deep: #63ccdd; --aqua-mark-edge: #228ea5;
     /* a clean azure */
     --sky-wash: #97c7f1; --sky-tint: #a9d9ff; --sky: #a9d9ff; --sky-shade: #5e9ce0; --sky-line: #b6dfff;
-    --sky-on-wash: var(--ink); --sky-on-wash-2: #4b3765; --sky-wash-line: var(--plum); --sky-wash-mark: var(--plum); --sky-on-mark: #ffffff; --sky-wash-lip: var(--sky); --sky-pale: #ddefff; --sky-deep: #71ace2;
+    --sky-on-wash: var(--ink); --sky-on-wash-2: #4b3765; --sky-wash-line: var(--plum); --sky-wash-mark: var(--plum); --sky-on-mark: #ffffff; --sky-wash-lip: var(--sky); --sky-pale: #ddefff; --sky-deep: #71ace2; --sky-mark-edge: #4078ca;
     /* clear violet */
     --lav-wash: #c4adef; --lav-tint: #d4bdff; --lav: #d4bdff; --lav-shade: #927be2; --lav-line: #dbcaff;
-    --lav-on-wash: var(--ink); --lav-on-wash-2: #4b3765; --lav-wash-line: var(--plum); --lav-wash-mark: var(--plum); --lav-on-mark: #ffffff; --lav-wash-lip: var(--lav); --lav-pale: #eee7ff; --lav-deep: #aa8ee0;
+    --lav-on-wash: var(--ink); --lav-on-wash-2: #4b3765; --lav-wash-line: var(--plum); --lav-wash-mark: var(--plum); --lav-on-mark: #ffffff; --lav-wash-lip: var(--lav); --lav-pale: #eee7ff; --lav-deep: #aa8ee0; --lav-mark-edge: #7559cb;
     /* cream: moonlit paper, for Opal and the Viv itself (not a hue of the rainbow) */
     --cream-wash: #e6e1f5; --cream-tint: #f6f3fd; --cream: #f6f3fd; --cream-shade: #b3a6dc; --cream-line: #edeffe;
-    --cream-on-wash: var(--ink); --cream-on-wash-2: #4b3765; --cream-wash-line: var(--plum); --cream-wash-mark: var(--plum); --cream-on-mark: #ffffff; --cream-wash-lip: var(--cream); --cream-pale: #f6f3fd; --cream-deep: #cdc3ee;
+    --cream-on-wash: var(--ink); --cream-on-wash-2: #4b3765; --cream-wash-line: var(--plum); --cream-wash-mark: var(--plum); --cream-on-mark: #ffffff; --cream-wash-lip: var(--cream); --cream-pale: #f6f3fd; --cream-deep: #cdc3ee; --cream-mark-edge: #8674b2;
     /* signals, outside the rainbow */
     --red: #fc5c71;  /* a true problem, always with words */
     --red-wash: #222a5a;  /* the quiet fill behind a problem: plain night; the red is the band and the tag */
@@ -309,31 +311,32 @@
   /* the seven hues and cream at night. A block is a LIT WINDOW (19 Nov): wash is the window's fill, a soft luminous
      pastel written on in ink; tint and the solid are the pastel itself (the pill, the lip, the other buttons);
      shade is the edge of its boxes and its bar's track; line is the hue as writing on the night; pale and deep
-     are its two other depths. One rule for all of them; every value set by hand, by eye, on real pages */
+     are its two other depths; mark edge edges its data marks (2 Dec 2026). One rule for all of them; every value set by
+     hand, by eye, on real pages */
   /* rose */
   --pink-wash: #e9a7c3; --pink-tint: #ffbcd8; --pink: #ffbcd8; --pink-shade: #d576b3; --pink-line: #ffc7de;
-  --pink-on-wash: var(--ink); --pink-on-wash-2: #4b3765; --pink-wash-line: var(--plum); --pink-wash-mark: var(--plum); --pink-on-mark: #ffffff; --pink-wash-lip: var(--pink); --pink-pale: #ffe5ef; --pink-deep: #d987ac;
+  --pink-on-wash: var(--ink); --pink-on-wash-2: #4b3765; --pink-wash-line: var(--plum); --pink-wash-mark: var(--plum); --pink-on-mark: #ffffff; --pink-wash-lip: var(--pink); --pink-pale: #ffe5ef; --pink-deep: #d987ac; --pink-mark-edge: #b95391;
   /* apricot */
   --peach-wash: #f2b493; --peach-tint: #ffc6ab; --peach: #ffc6ab; --peach-shade: #e47d6d; --peach-line: #ffcfb9;
-  --peach-on-wash: var(--ink); --peach-on-wash-2: #4b3765; --peach-wash-line: var(--plum); --peach-wash-mark: var(--plum); --peach-on-mark: #ffffff; --peach-wash-lip: var(--peach); --peach-pale: #ffe8db; --peach-deep: #e89771;
+  --peach-on-wash: var(--ink); --peach-on-wash-2: #4b3765; --peach-wash-line: var(--plum); --peach-wash-mark: var(--plum); --peach-on-mark: #ffffff; --peach-wash-lip: var(--peach); --peach-pale: #ffe8db; --peach-deep: #e89771; --peach-mark-edge: #cc5d3a;
   /* moonlit gold */
   --butter-wash: #eadc96; --butter-tint: #fcf1aa; --butter: #fcf1aa; --butter-shade: #e4b65c; --butter-line: #fcf1aa;
-  --butter-on-wash: var(--ink); --butter-on-wash-2: #4b3765; --butter-wash-line: var(--plum); --butter-wash-mark: var(--plum); --butter-on-mark: #ffffff; --butter-wash-lip: var(--butter); --butter-pale: #f8f2d2; --butter-deep: #e4c76c;
+  --butter-on-wash: var(--ink); --butter-on-wash-2: #4b3765; --butter-wash-line: var(--plum); --butter-wash-mark: var(--plum); --butter-on-mark: #ffffff; --butter-wash-lip: var(--butter); --butter-pale: #f8f2d2; --butter-deep: #e4c76c; --butter-mark-edge: #b8801f;
   /* mint */
   --mint-wash: #89dbbe; --mint-tint: #9bf4cf; --mint: #9bf4cf; --mint-shade: #43bba7; --mint-line: #9bf4cf;
-  --mint-on-wash: var(--ink); --mint-on-wash-2: #4b3765; --mint-wash-line: var(--plum); --mint-wash-mark: var(--plum); --mint-on-mark: #ffffff; --mint-wash-lip: var(--mint); --mint-pale: #d7f6ea; --mint-deep: #5dc2a5;
+  --mint-on-wash: var(--ink); --mint-on-wash-2: #4b3765; --mint-wash-line: var(--plum); --mint-wash-mark: var(--plum); --mint-on-mark: #ffffff; --mint-wash-lip: var(--mint); --mint-pale: #d7f6ea; --mint-deep: #5dc2a5; --mint-mark-edge: #1d9387;
   /* aqua: a clear pool, between mint and sky */
   --aqua-wash: #8fe4f0; --aqua-tint: #96f1fb; --aqua: #96f1fb; --aqua-shade: #39b7cb; --aqua-line: #a3eff7;
-  --aqua-on-wash: var(--ink); --aqua-on-wash-2: #4b3765; --aqua-wash-line: var(--plum); --aqua-wash-mark: var(--plum); --aqua-on-mark: #ffffff; --aqua-wash-lip: var(--aqua); --aqua-pale: #d4f6fb; --aqua-deep: #63ccdd;
+  --aqua-on-wash: var(--ink); --aqua-on-wash-2: #4b3765; --aqua-wash-line: var(--plum); --aqua-wash-mark: var(--plum); --aqua-on-mark: #ffffff; --aqua-wash-lip: var(--aqua); --aqua-pale: #d4f6fb; --aqua-deep: #63ccdd; --aqua-mark-edge: #228ea5;
   /* a clean azure */
   --sky-wash: #97c7f1; --sky-tint: #a9d9ff; --sky: #a9d9ff; --sky-shade: #5e9ce0; --sky-line: #b6dfff;
-  --sky-on-wash: var(--ink); --sky-on-wash-2: #4b3765; --sky-wash-line: var(--plum); --sky-wash-mark: var(--plum); --sky-on-mark: #ffffff; --sky-wash-lip: var(--sky); --sky-pale: #ddefff; --sky-deep: #71ace2;
+  --sky-on-wash: var(--ink); --sky-on-wash-2: #4b3765; --sky-wash-line: var(--plum); --sky-wash-mark: var(--plum); --sky-on-mark: #ffffff; --sky-wash-lip: var(--sky); --sky-pale: #ddefff; --sky-deep: #71ace2; --sky-mark-edge: #4078ca;
   /* clear violet */
   --lav-wash: #c4adef; --lav-tint: #d4bdff; --lav: #d4bdff; --lav-shade: #927be2; --lav-line: #dbcaff;
-  --lav-on-wash: var(--ink); --lav-on-wash-2: #4b3765; --lav-wash-line: var(--plum); --lav-wash-mark: var(--plum); --lav-on-mark: #ffffff; --lav-wash-lip: var(--lav); --lav-pale: #eee7ff; --lav-deep: #aa8ee0;
+  --lav-on-wash: var(--ink); --lav-on-wash-2: #4b3765; --lav-wash-line: var(--plum); --lav-wash-mark: var(--plum); --lav-on-mark: #ffffff; --lav-wash-lip: var(--lav); --lav-pale: #eee7ff; --lav-deep: #aa8ee0; --lav-mark-edge: #7559cb;
   /* cream: moonlit paper, for Opal and the Viv itself (not a hue of the rainbow) */
   --cream-wash: #e6e1f5; --cream-tint: #f6f3fd; --cream: #f6f3fd; --cream-shade: #b3a6dc; --cream-line: #edeffe;
-  --cream-on-wash: var(--ink); --cream-on-wash-2: #4b3765; --cream-wash-line: var(--plum); --cream-wash-mark: var(--plum); --cream-on-mark: #ffffff; --cream-wash-lip: var(--cream); --cream-pale: #f6f3fd; --cream-deep: #cdc3ee;
+  --cream-on-wash: var(--ink); --cream-on-wash-2: #4b3765; --cream-wash-line: var(--plum); --cream-wash-mark: var(--plum); --cream-on-mark: #ffffff; --cream-wash-lip: var(--cream); --cream-pale: #f6f3fd; --cream-deep: #cdc3ee; --cream-mark-edge: #8674b2;
   /* signals, outside the rainbow */
   --red: #fc5c71;  /* a true problem, always with words */
   --red-wash: #222a5a;  /* the quiet fill behind a problem: plain night; the red is the band and the tag */
@@ -429,37 +432,37 @@
 
 /* ---------- a block wearing a hue: data-hue on any element hands it the hue's five steps ---------- */
 [data-hue="pink"] { --hue: var(--pink); --hue-wash: var(--pink-wash); --hue-tint: var(--pink-tint); --hue-shade: var(--pink-shade); --hue-line: var(--pink-line);
-  --hue-on-wash: var(--pink-on-wash); --hue-on-wash-2: var(--pink-on-wash-2); --hue-wash-line: var(--pink-wash-line); --hue-wash-mark: var(--pink-wash-mark); --hue-on-mark: var(--pink-on-mark); --hue-wash-lip: var(--pink-wash-lip); --hue-pale: var(--pink-pale); --hue-deep: var(--pink-deep); }
+  --hue-on-wash: var(--pink-on-wash); --hue-on-wash-2: var(--pink-on-wash-2); --hue-wash-line: var(--pink-wash-line); --hue-wash-mark: var(--pink-wash-mark); --hue-on-mark: var(--pink-on-mark); --hue-wash-lip: var(--pink-wash-lip); --hue-pale: var(--pink-pale); --hue-deep: var(--pink-deep); --hue-mark-edge: var(--pink-mark-edge); }
 [data-hue="peach"] { --hue: var(--peach); --hue-wash: var(--peach-wash); --hue-tint: var(--peach-tint); --hue-shade: var(--peach-shade); --hue-line: var(--peach-line);
-  --hue-on-wash: var(--peach-on-wash); --hue-on-wash-2: var(--peach-on-wash-2); --hue-wash-line: var(--peach-wash-line); --hue-wash-mark: var(--peach-wash-mark); --hue-on-mark: var(--peach-on-mark); --hue-wash-lip: var(--peach-wash-lip); --hue-pale: var(--peach-pale); --hue-deep: var(--peach-deep); }
+  --hue-on-wash: var(--peach-on-wash); --hue-on-wash-2: var(--peach-on-wash-2); --hue-wash-line: var(--peach-wash-line); --hue-wash-mark: var(--peach-wash-mark); --hue-on-mark: var(--peach-on-mark); --hue-wash-lip: var(--peach-wash-lip); --hue-pale: var(--peach-pale); --hue-deep: var(--peach-deep); --hue-mark-edge: var(--peach-mark-edge); }
 [data-hue="butter"] { --hue: var(--butter); --hue-wash: var(--butter-wash); --hue-tint: var(--butter-tint); --hue-shade: var(--butter-shade); --hue-line: var(--butter-line);
-  --hue-on-wash: var(--butter-on-wash); --hue-on-wash-2: var(--butter-on-wash-2); --hue-wash-line: var(--butter-wash-line); --hue-wash-mark: var(--butter-wash-mark); --hue-on-mark: var(--butter-on-mark); --hue-wash-lip: var(--butter-wash-lip); --hue-pale: var(--butter-pale); --hue-deep: var(--butter-deep); }
+  --hue-on-wash: var(--butter-on-wash); --hue-on-wash-2: var(--butter-on-wash-2); --hue-wash-line: var(--butter-wash-line); --hue-wash-mark: var(--butter-wash-mark); --hue-on-mark: var(--butter-on-mark); --hue-wash-lip: var(--butter-wash-lip); --hue-pale: var(--butter-pale); --hue-deep: var(--butter-deep); --hue-mark-edge: var(--butter-mark-edge); }
 [data-hue="mint"] { --hue: var(--mint); --hue-wash: var(--mint-wash); --hue-tint: var(--mint-tint); --hue-shade: var(--mint-shade); --hue-line: var(--mint-line);
-  --hue-on-wash: var(--mint-on-wash); --hue-on-wash-2: var(--mint-on-wash-2); --hue-wash-line: var(--mint-wash-line); --hue-wash-mark: var(--mint-wash-mark); --hue-on-mark: var(--mint-on-mark); --hue-wash-lip: var(--mint-wash-lip); --hue-pale: var(--mint-pale); --hue-deep: var(--mint-deep); }
+  --hue-on-wash: var(--mint-on-wash); --hue-on-wash-2: var(--mint-on-wash-2); --hue-wash-line: var(--mint-wash-line); --hue-wash-mark: var(--mint-wash-mark); --hue-on-mark: var(--mint-on-mark); --hue-wash-lip: var(--mint-wash-lip); --hue-pale: var(--mint-pale); --hue-deep: var(--mint-deep); --hue-mark-edge: var(--mint-mark-edge); }
 [data-hue="aqua"] { --hue: var(--aqua); --hue-wash: var(--aqua-wash); --hue-tint: var(--aqua-tint); --hue-shade: var(--aqua-shade); --hue-line: var(--aqua-line);
-  --hue-on-wash: var(--aqua-on-wash); --hue-on-wash-2: var(--aqua-on-wash-2); --hue-wash-line: var(--aqua-wash-line); --hue-wash-mark: var(--aqua-wash-mark); --hue-on-mark: var(--aqua-on-mark); --hue-wash-lip: var(--aqua-wash-lip); --hue-pale: var(--aqua-pale); --hue-deep: var(--aqua-deep); }
+  --hue-on-wash: var(--aqua-on-wash); --hue-on-wash-2: var(--aqua-on-wash-2); --hue-wash-line: var(--aqua-wash-line); --hue-wash-mark: var(--aqua-wash-mark); --hue-on-mark: var(--aqua-on-mark); --hue-wash-lip: var(--aqua-wash-lip); --hue-pale: var(--aqua-pale); --hue-deep: var(--aqua-deep); --hue-mark-edge: var(--aqua-mark-edge); }
 [data-hue="sky"] { --hue: var(--sky); --hue-wash: var(--sky-wash); --hue-tint: var(--sky-tint); --hue-shade: var(--sky-shade); --hue-line: var(--sky-line);
-  --hue-on-wash: var(--sky-on-wash); --hue-on-wash-2: var(--sky-on-wash-2); --hue-wash-line: var(--sky-wash-line); --hue-wash-mark: var(--sky-wash-mark); --hue-on-mark: var(--sky-on-mark); --hue-wash-lip: var(--sky-wash-lip); --hue-pale: var(--sky-pale); --hue-deep: var(--sky-deep); }
+  --hue-on-wash: var(--sky-on-wash); --hue-on-wash-2: var(--sky-on-wash-2); --hue-wash-line: var(--sky-wash-line); --hue-wash-mark: var(--sky-wash-mark); --hue-on-mark: var(--sky-on-mark); --hue-wash-lip: var(--sky-wash-lip); --hue-pale: var(--sky-pale); --hue-deep: var(--sky-deep); --hue-mark-edge: var(--sky-mark-edge); }
 [data-hue="lav"] { --hue: var(--lav); --hue-wash: var(--lav-wash); --hue-tint: var(--lav-tint); --hue-shade: var(--lav-shade); --hue-line: var(--lav-line);
-  --hue-on-wash: var(--lav-on-wash); --hue-on-wash-2: var(--lav-on-wash-2); --hue-wash-line: var(--lav-wash-line); --hue-wash-mark: var(--lav-wash-mark); --hue-on-mark: var(--lav-on-mark); --hue-wash-lip: var(--lav-wash-lip); --hue-pale: var(--lav-pale); --hue-deep: var(--lav-deep); }
+  --hue-on-wash: var(--lav-on-wash); --hue-on-wash-2: var(--lav-on-wash-2); --hue-wash-line: var(--lav-wash-line); --hue-wash-mark: var(--lav-wash-mark); --hue-on-mark: var(--lav-on-mark); --hue-wash-lip: var(--lav-wash-lip); --hue-pale: var(--lav-pale); --hue-deep: var(--lav-deep); --hue-mark-edge: var(--lav-mark-edge); }
 [data-hue="cream"] { --hue: var(--cream); --hue-wash: var(--cream-wash); --hue-tint: var(--cream-tint); --hue-shade: var(--cream-shade); --hue-line: var(--cream-line);
-  --hue-on-wash: var(--cream-on-wash); --hue-on-wash-2: var(--cream-on-wash-2); --hue-wash-line: var(--cream-wash-line); --hue-wash-mark: var(--cream-wash-mark); --hue-on-mark: var(--cream-on-mark); --hue-wash-lip: var(--cream-wash-lip); --hue-pale: var(--cream-pale); --hue-deep: var(--cream-deep); }
+  --hue-on-wash: var(--cream-on-wash); --hue-on-wash-2: var(--cream-on-wash-2); --hue-wash-line: var(--cream-wash-line); --hue-wash-mark: var(--cream-wash-mark); --hue-on-mark: var(--cream-on-mark); --hue-wash-lip: var(--cream-wash-lip); --hue-pale: var(--cream-pale); --hue-deep: var(--cream-deep); --hue-mark-edge: var(--cream-mark-edge); }
 [data-hue="plans"] { --hue: var(--sky); --hue-wash: var(--sky-wash); --hue-tint: var(--sky-tint); --hue-shade: var(--sky-shade); --hue-line: var(--sky-line);
-  --hue-on-wash: var(--sky-on-wash); --hue-on-wash-2: var(--sky-on-wash-2); --hue-wash-line: var(--sky-wash-line); --hue-wash-mark: var(--sky-wash-mark); --hue-on-mark: var(--sky-on-mark); --hue-wash-lip: var(--sky-wash-lip); --hue-pale: var(--sky-pale); --hue-deep: var(--sky-deep); }
+  --hue-on-wash: var(--sky-on-wash); --hue-on-wash-2: var(--sky-on-wash-2); --hue-wash-line: var(--sky-wash-line); --hue-wash-mark: var(--sky-wash-mark); --hue-on-mark: var(--sky-on-mark); --hue-wash-lip: var(--sky-wash-lip); --hue-pale: var(--sky-pale); --hue-deep: var(--sky-deep); --hue-mark-edge: var(--sky-mark-edge); }
 [data-hue="me"] { --hue: var(--butter); --hue-wash: var(--butter-wash); --hue-tint: var(--butter-tint); --hue-shade: var(--butter-shade); --hue-line: var(--butter-line);
-  --hue-on-wash: var(--butter-on-wash); --hue-on-wash-2: var(--butter-on-wash-2); --hue-wash-line: var(--butter-wash-line); --hue-wash-mark: var(--butter-wash-mark); --hue-on-mark: var(--butter-on-mark); --hue-wash-lip: var(--butter-wash-lip); --hue-pale: var(--butter-pale); --hue-deep: var(--butter-deep); }
+  --hue-on-wash: var(--butter-on-wash); --hue-on-wash-2: var(--butter-on-wash-2); --hue-wash-line: var(--butter-wash-line); --hue-wash-mark: var(--butter-wash-mark); --hue-on-mark: var(--butter-on-mark); --hue-wash-lip: var(--butter-wash-lip); --hue-pale: var(--butter-pale); --hue-deep: var(--butter-deep); --hue-mark-edge: var(--butter-mark-edge); }
 [data-hue="home"] { --hue: var(--peach); --hue-wash: var(--peach-wash); --hue-tint: var(--peach-tint); --hue-shade: var(--peach-shade); --hue-line: var(--peach-line);
-  --hue-on-wash: var(--peach-on-wash); --hue-on-wash-2: var(--peach-on-wash-2); --hue-wash-line: var(--peach-wash-line); --hue-wash-mark: var(--peach-wash-mark); --hue-on-mark: var(--peach-on-mark); --hue-wash-lip: var(--peach-wash-lip); --hue-pale: var(--peach-pale); --hue-deep: var(--peach-deep); }
+  --hue-on-wash: var(--peach-on-wash); --hue-on-wash-2: var(--peach-on-wash-2); --hue-wash-line: var(--peach-wash-line); --hue-wash-mark: var(--peach-wash-mark); --hue-on-mark: var(--peach-on-mark); --hue-wash-lip: var(--peach-wash-lip); --hue-pale: var(--peach-pale); --hue-deep: var(--peach-deep); --hue-mark-edge: var(--peach-mark-edge); }
 [data-hue="people"] { --hue: var(--pink); --hue-wash: var(--pink-wash); --hue-tint: var(--pink-tint); --hue-shade: var(--pink-shade); --hue-line: var(--pink-line);
-  --hue-on-wash: var(--pink-on-wash); --hue-on-wash-2: var(--pink-on-wash-2); --hue-wash-line: var(--pink-wash-line); --hue-wash-mark: var(--pink-wash-mark); --hue-on-mark: var(--pink-on-mark); --hue-wash-lip: var(--pink-wash-lip); --hue-pale: var(--pink-pale); --hue-deep: var(--pink-deep); }
+  --hue-on-wash: var(--pink-on-wash); --hue-on-wash-2: var(--pink-on-wash-2); --hue-wash-line: var(--pink-wash-line); --hue-wash-mark: var(--pink-wash-mark); --hue-on-mark: var(--pink-on-mark); --hue-wash-lip: var(--pink-wash-lip); --hue-pale: var(--pink-pale); --hue-deep: var(--pink-deep); --hue-mark-edge: var(--pink-mark-edge); }
 [data-hue="stream"] { --hue: var(--aqua); --hue-wash: var(--aqua-wash); --hue-tint: var(--aqua-tint); --hue-shade: var(--aqua-shade); --hue-line: var(--aqua-line);
-  --hue-on-wash: var(--aqua-on-wash); --hue-on-wash-2: var(--aqua-on-wash-2); --hue-wash-line: var(--aqua-wash-line); --hue-wash-mark: var(--aqua-wash-mark); --hue-on-mark: var(--aqua-on-mark); --hue-wash-lip: var(--aqua-wash-lip); --hue-pale: var(--aqua-pale); --hue-deep: var(--aqua-deep); }
+  --hue-on-wash: var(--aqua-on-wash); --hue-on-wash-2: var(--aqua-on-wash-2); --hue-wash-line: var(--aqua-wash-line); --hue-wash-mark: var(--aqua-wash-mark); --hue-on-mark: var(--aqua-on-mark); --hue-wash-lip: var(--aqua-wash-lip); --hue-pale: var(--aqua-pale); --hue-deep: var(--aqua-deep); --hue-mark-edge: var(--aqua-mark-edge); }
 [data-hue="growing"] { --hue: var(--mint); --hue-wash: var(--mint-wash); --hue-tint: var(--mint-tint); --hue-shade: var(--mint-shade); --hue-line: var(--mint-line);
-  --hue-on-wash: var(--mint-on-wash); --hue-on-wash-2: var(--mint-on-wash-2); --hue-wash-line: var(--mint-wash-line); --hue-wash-mark: var(--mint-wash-mark); --hue-on-mark: var(--mint-on-mark); --hue-wash-lip: var(--mint-wash-lip); --hue-pale: var(--mint-pale); --hue-deep: var(--mint-deep); }
+  --hue-on-wash: var(--mint-on-wash); --hue-on-wash-2: var(--mint-on-wash-2); --hue-wash-line: var(--mint-wash-line); --hue-wash-mark: var(--mint-wash-mark); --hue-on-mark: var(--mint-on-mark); --hue-wash-lip: var(--mint-wash-lip); --hue-pale: var(--mint-pale); --hue-deep: var(--mint-deep); --hue-mark-edge: var(--mint-mark-edge); }
 [data-hue="library"] { --hue: var(--lav); --hue-wash: var(--lav-wash); --hue-tint: var(--lav-tint); --hue-shade: var(--lav-shade); --hue-line: var(--lav-line);
-  --hue-on-wash: var(--lav-on-wash); --hue-on-wash-2: var(--lav-on-wash-2); --hue-wash-line: var(--lav-wash-line); --hue-wash-mark: var(--lav-wash-mark); --hue-on-mark: var(--lav-on-mark); --hue-wash-lip: var(--lav-wash-lip); --hue-pale: var(--lav-pale); --hue-deep: var(--lav-deep); }
+  --hue-on-wash: var(--lav-on-wash); --hue-on-wash-2: var(--lav-on-wash-2); --hue-wash-line: var(--lav-wash-line); --hue-wash-mark: var(--lav-wash-mark); --hue-on-mark: var(--lav-on-mark); --hue-wash-lip: var(--lav-wash-lip); --hue-pale: var(--lav-pale); --hue-deep: var(--lav-deep); --hue-mark-edge: var(--lav-mark-edge); }
 [data-hue="viv"] { --hue: var(--cream); --hue-wash: var(--cream-wash); --hue-tint: var(--cream-tint); --hue-shade: var(--cream-shade); --hue-line: var(--cream-line);
-  --hue-on-wash: var(--cream-on-wash); --hue-on-wash-2: var(--cream-on-wash-2); --hue-wash-line: var(--cream-wash-line); --hue-wash-mark: var(--cream-wash-mark); --hue-on-mark: var(--cream-on-mark); --hue-wash-lip: var(--cream-wash-lip); --hue-pale: var(--cream-pale); --hue-deep: var(--cream-deep); }
+  --hue-on-wash: var(--cream-on-wash); --hue-on-wash-2: var(--cream-on-wash-2); --hue-wash-line: var(--cream-wash-line); --hue-wash-mark: var(--cream-wash-mark); --hue-on-mark: var(--cream-on-mark); --hue-wash-lip: var(--cream-wash-lip); --hue-pale: var(--cream-pale); --hue-deep: var(--cream-deep); --hue-mark-edge: var(--cream-mark-edge); }
 
 /* how a hue is worn in light: the default, and inside any data-theme="light" */
 [data-hue],
