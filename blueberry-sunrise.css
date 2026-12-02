@@ -1,6 +1,6 @@
-/* Blueberry Sunrise 1.5.0: a design system, as one self-contained file of CSS custom properties.
+/* Blueberry Sunrise 1.6.0: a design system, as one self-contained file of CSS custom properties.
 
-   GENERATED from the Blueberry Sunrise root 6197a22f7db9; never edit this file by hand (a change here is overwritten by
+   GENERATED from the Blueberry Sunrise root 45f6f88df0a3; never edit this file by hand (a change here is overwritten by
    the next generation).
 
    Light is the sunrise: sunlight on cream, cool violet shadow, clean pastel blocks in a plum outline. Dark is the
@@ -18,11 +18,11 @@
 
    Contrast, worked out for every pair of writing or mark that can occur (WCAG ratio; body text 4.5 or better,
    large text, outlines and marks 3 or better):
-   715 pairs, every one passing; the full table is in the record. The lowest of each kind:
+   731 pairs, every one passing; the full table is in the record. The lowest of each kind:
    light  writing  lav:hue-wash-line on lav:hue-fill #5d3bbc on #d6c1ff   4.59  (floor 4.5)
    light  mark     butter-mark-edge on butter:hue-box #c0881f on #ffffff   3.10  (floor 3)
    dark   writing  ink-2 on amber                   #55426f on #ffb66c   5.08  (floor 4.5)
-   dark   mark     butter-mark-edge on butter:hue-box #b8801f on #fbfaff   3.29  (floor 3)
+   dark   mark     butter-mark-edge on butter:hue-missed #b8801f on #f8f2d2   3.03  (floor 3)
 */
 
 /* ---------- light: the default, and any element with data-theme="light" ---------- */
@@ -472,7 +472,7 @@
   --hue-box: var(--paper); --hue-box-line: var(--hue-shade); --hue-track: var(--paper); --hue-mark: var(--hue-wash-mark);
   --hue-pill: var(--paper); --hue-go: var(--hue-wash-mark); --hue-on-go: var(--hue-on-mark); --hue-go-lip: var(--lip);
   --hue-button: var(--raised); --hue-on-button: var(--text); --hue-button-lip: var(--lip); --hue-outline: var(--control-line);
-  --hue-ring: var(--ring); --hue-pale-line: var(--block-line);
+  --hue-ring: var(--ring); --hue-pale-line: var(--block-line); --hue-missed: var(--hue-box);
   --hue-block-line: var(--block-line); --hue-block-width: var(--block-width); --hue-title: var(--fs-18);
 }
 /* how a hue is worn in dark: the system setting, unless inside data-theme="light" */
@@ -482,7 +482,7 @@
     --hue-box: var(--lit-input); --hue-box-line: var(--hue-shade); --hue-track: var(--hue-shade); --hue-mark: var(--hue-wash-mark);
     --hue-pill: var(--hue); --hue-go: var(--hue-wash-mark); --hue-on-go: var(--hue-on-mark); --hue-go-lip: var(--ink);
     --hue-button: var(--hue-tint); --hue-on-button: var(--ink); --hue-button-lip: var(--hue-wash-mark); --hue-outline: var(--ink);
-    --hue-ring: var(--lit-ring); --hue-pale-line: var(--hue-shade);
+    --hue-ring: var(--lit-ring); --hue-pale-line: var(--hue-shade); --hue-missed: var(--hue-pale);
   }
 }
 /* and inside data-theme="dark", on the page or on any element */
@@ -492,7 +492,7 @@
   --hue-box: var(--lit-input); --hue-box-line: var(--hue-shade); --hue-track: var(--hue-shade); --hue-mark: var(--hue-wash-mark);
   --hue-pill: var(--hue); --hue-go: var(--hue-wash-mark); --hue-on-go: var(--hue-on-mark); --hue-go-lip: var(--ink);
   --hue-button: var(--hue-tint); --hue-on-button: var(--ink); --hue-button-lip: var(--hue-wash-mark); --hue-outline: var(--ink);
-  --hue-ring: var(--lit-ring); --hue-pale-line: var(--hue-shade);
+  --hue-ring: var(--lit-ring); --hue-pale-line: var(--hue-shade); --hue-missed: var(--hue-pale);
 }
 
 /* STAKES AS DEPTH: three depths of a hue, meaning the same in every wing. This is the whole table:
